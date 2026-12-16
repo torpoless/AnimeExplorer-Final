@@ -8,4 +8,4 @@
 |:---:|:---:|
 | <img src="docs/offline.png" width="260" alt="Нет интернета. Перечёркнутый значок Wi-Fi и подсказка о подключении к сети."> | <img src="docs/load-error.png" width="260" alt="Не удалось загрузить топ аниме. Значок списка с восклицательным знаком и предложение повторить загрузку."> |
 
-[История разработки и PR](https://github.com/torpoless/AnimeExplorerU/pull/1)
+[Релиз с APK и App Bundle](https://github.com/torpoless/AnimeExplorer-Final/releases/tag/v1.0.0)
