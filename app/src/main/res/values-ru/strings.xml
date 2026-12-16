@@ -1,0 +1,7 @@
+<resources>
+    <string name="list_offline_title">Нет интернета</string>
+    <string name="list_offline_message">Список ещё не сохранён. Подключитесь к Wi-Fi или мобильной сети и повторите попытку.</string>
+    <string name="list_failed_title">Не удалось загрузить топ аниме</string>
+    <string name="list_failed_message">Возникла ошибка при загрузке списка. Попробуйте ещё раз через минуту.</string>
+    <string name="list_retry">Повторить</string>
+</resources>

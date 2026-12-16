@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AnimeExplorer</string>
+    <string name="rating">Rating: %1$s</string>
+    <string name="list_offline_title">No internet connection</string>
+    <string name="list_offline_message">No list is saved yet. Connect to Wi-Fi or mobile data and try again.</string>
+    <string name="list_failed_title">Couldn\'t load top anime</string>
+    <string name="list_failed_message">Something went wrong while loading the list. Please try again in a minute.</string>
+    <string name="list_retry">Try again</string>
+</resources>

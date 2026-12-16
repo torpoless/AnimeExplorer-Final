@@ -1,0 +1,1 @@
+-keep class com.animeExplorer.data.remote.** implements java.io.Serializable { *; }
