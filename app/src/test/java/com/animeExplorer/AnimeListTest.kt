@@ -10,8 +10,11 @@ import com.animeExplorer.ui.viewmodel.AnimeListError
 import com.animeExplorer.ui.viewmodel.AnimeListViewModel
 import com.google.gson.Gson
 import kotlinx.coroutines.Dispatchers
+import okhttp3.ResponseBody.Companion.toResponseBody
 import org.junit.Assert.*
 import org.junit.Test
+import retrofit2.HttpException
+import retrofit2.Response
 import java.net.SocketTimeoutException
 import java.net.UnknownHostException
 
@@ -72,6 +75,17 @@ class AnimeListTest {
     fun dnsFailureWithInternetIsNotOffline() {
         online = true
         assertEquals(AnimeListError.LOAD_FAILED, viewModel().state.value.error)
+    }
+
+    @Test
+    fun serviceUnavailableShowsLoadFailure() {
+        online = true
+        response = {
+            throw HttpException(Response.error<TopAnimeResponse>(503, "Service Unavailable".toResponseBody()))
+        }
+        val state = viewModel().state.value
+        assertEquals(AnimeListError.LOAD_FAILED, state.error)
+        assertFalse(state.isLoading)
     }
 
     @Test
